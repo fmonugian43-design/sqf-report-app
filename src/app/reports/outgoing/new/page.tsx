@@ -116,6 +116,8 @@ const PRODUCT_CATEGORIES = [
     products: [
       "Micheladas Antojitos Peach Rings",
       "Micheladas Antojitos Watermelon Rings",
+      "Micheladas Antojitos Manguitos",
+      "Micheladas Antojitos Assorted Sour Balls",
     ],
   },
   {
