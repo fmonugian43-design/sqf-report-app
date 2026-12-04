@@ -104,6 +104,10 @@ const PRODUCT_CATEGORIES = [
     ],
   },
   {
+    label: "Micheladas Antojitos Jerky",
+    products: ["Micheladas Antojitos Chile Limon Beef Jerky"],
+  },
+  {
     label: "Settlers Jerky",
     products: [
       "Settlers Jerky - Prime Rib",
