@@ -116,6 +116,10 @@ const PRODUCT_CATEGORIES = [
     ],
   },
   {
+    label: "Micheladas Antojitos Peanuts",
+    products: ["Micheladas Antojitos Spanish Peanuts"],
+  },
+  {
     label: "Micheladas Antojitos Candy",
     products: [
       "Micheladas Antojitos Peach Rings",
